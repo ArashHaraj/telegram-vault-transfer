@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "telegram-vault-transfer"
+version = "0.1.0"
+description = "Securely migrate Telegram Saved Messages to another Telegram account using your own authorized Telegram session."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[tool.setuptools.packages.find]
+where = ["src"]
