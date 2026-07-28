@@ -135,6 +135,16 @@ telegram-vault-transfer/
 - Telethon
 - asyncio
 
+## 🧪 Testing
+
+Run the test suite from the repository root using the virtual environment:
+
+```bash
+./.venv/bin/python -m pytest
+```
+
+The project uses `pytest` with test discovery configured to scan the `tests/` directory and import production code from `src/`.
+
 ---
 
 ## ⚠️ Disclaimer
